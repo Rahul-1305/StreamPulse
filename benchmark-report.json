@@ -1,0 +1,19 @@
+{
+  "scope": "Single-process SQLite WAL local synthetic benchmark; excludes Kafka, network, model and production infrastructure",
+  "python": "3.12.16",
+  "platform": "Linux x86_64",
+  "events": 10000,
+  "batch_size": 500,
+  "project_batch": 1000,
+  "ingest_seconds": 0.1034,
+  "ingest_events_per_second": 96694.2,
+  "projection_seconds": 0.1859,
+  "projection_events_per_second": 53780.8,
+  "duplicate_seconds": 0.1409,
+  "duplicates_suppressed": 10000,
+  "replay_seconds": 0.1055,
+  "replay_equivalent": true,
+  "late_events": 750,
+  "pending": 0,
+  "passed": true
+}

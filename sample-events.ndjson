@@ -1,0 +1,10 @@
+{"schema_version":1,"event_id":"demo-f91582188c6817-0","service":"accounts","event_time":"2026-01-01T12:00:00Z","status":200,"latency_ms":68.515}
+{"schema_version":1,"event_id":"demo-f91582188c6817-1","service":"accounts","event_time":"2026-01-01T12:00:03Z","status":200,"latency_ms":86.51}
+{"schema_version":1,"event_id":"demo-f91582188c6817-2","service":"checkout","event_time":"2026-01-01T12:00:06Z","status":200,"latency_ms":136.631}
+{"schema_version":1,"event_id":"demo-f91582188c6817-3","service":"checkout","event_time":"2026-01-01T12:00:09Z","status":200,"latency_ms":292.866}
+{"schema_version":1,"event_id":"demo-f91582188c6817-4","service":"search","event_time":"2026-01-01T12:00:12Z","status":200,"latency_ms":204.08}
+{"schema_version":1,"event_id":"demo-f91582188c6817-5","service":"checkout","event_time":"2026-01-01T12:00:15Z","status":200,"latency_ms":251.597}
+{"schema_version":1,"event_id":"demo-f91582188c6817-6","service":"catalog","event_time":"2026-01-01T12:00:18Z","status":200,"latency_ms":425.24}
+{"schema_version":1,"event_id":"demo-f91582188c6817-7","service":"search","event_time":"2026-01-01T12:00:21Z","status":200,"latency_ms":247.862}
+{"schema_version":1,"event_id":"demo-f91582188c6817-8","service":"catalog","event_time":"2026-01-01T12:00:24Z","status":200,"latency_ms":120.19}
+{"schema_version":1,"event_id":"demo-f91582188c6817-9","service":"checkout","event_time":"2026-01-01T12:00:27Z","status":200,"latency_ms":51.38}

@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "event_id": {
+      "pattern": "^[A-Za-z0-9_.:-]{1,100}$",
+      "title": "Event Id",
+      "type": "string"
+    },
+    "service": {
+      "pattern": "^[a-zA-Z0-9_-]{1,40}$",
+      "title": "Service",
+      "type": "string"
+    },
+    "event_time": {
+      "format": "date-time",
+      "title": "Event Time",
+      "type": "string"
+    },
+    "status": {
+      "maximum": 599,
+      "minimum": 100,
+      "title": "Status",
+      "type": "integer"
+    },
+    "latency_ms": {
+      "maximum": 120000,
+      "minimum": 0,
+      "title": "Latency Ms",
+      "type": "number"
+    }
+  },
+  "required": [
+    "event_id",
+    "service",
+    "event_time",
+    "status",
+    "latency_ms"
+  ],
+  "title": "Event",
+  "type": "object"
+}
